@@ -1,0 +1,2714 @@
+
+/* تنظیمات فونت */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #faf9f6;
+    color: #263e35;
+    line-height: 1.8;
+    direction: rtl; /* راست‌چین کردن صفحه فارسی */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* هدر سایت */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf9f6;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eae8e1;
+}
+
+/* لوگوی نام امیرحسین */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #263e35;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: #b17b50;
+    font-size: 22px;
+}
+
+/* منوی اصلی */
+
+.navbar a {
+    font-size: 14px;
+    color: #555b56;
+    transition: 0.3s;
+}
+
+/* افکت همگام رفتن موس روی لینک */
+
+.navbar a:hover  {
+    color: #b17b50;
+}
+
+/* بخش اصلی معرفی */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    direction: ltr;
+
+}
+
+.hero-visual {
+    width: 50%;
+    max-width: 560px;
+    direction: ltr;
+}
+
+.hero-content {
+    width: 50%;
+    direction: rtl; /* راست‌چین کردن متن معرفی */
+}
+
+/* کارت اصلی */
+
+.portfolio-card {
+    background-color: #ffffff;
+    border: 1px solid #e7e5df;
+    border-radius: 20px;
+    overflow: hidden;
+     box-shadow: 0 25px 60px rgba(38, 62, 53, 0.10); 
+}
+
+/* نوار بالای کارت */
+
+.portfolio-top {
+    background-color: #f1f0eb;
+    padding: 13px 20px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #777;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #b17b50;
+}
+
+.window-dots span:nth-child(2) {
+    background-color: #d7b58d;
+}
+
+.window-dots span:nth-child(3) {
+    background-color: #8caa94;
+}
+
+.portfolio-content {
+    padding: 30px;
+    min-height: 260px;
+    background-color: #faf9f6;
+}
+
+.mini-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-header strong {
+    font-size: 22px;
+    color: #263e35;
+}
+
+.mini-header nav {
+    display: flex;
+    gap: 15px;
+    font-size: 10px;
+    color: #777;
+
+}
+
+.mini-main {
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   margin-top: 45px;
+}
+
+.mini-text h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.mini-text p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.circle-shape {
+    width: 110px;
+    height: 110px;
+     background: linear-gradient(135deg, #263e35, #6d947c); /* طیف رنگی */
+    border-radius: 50%;           /* تبدیل مربع به دایره */
+    box-shadow: 0 10px 30px rgba(38, 62, 53, 0.2);
+}
+
+.terminal { /* انتخاب بخش ترمینال */
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی کادر */
+    color: #faf9f6; /* رنگ متن */
+    font-size: 13px; /* اندازه فونت */
+    border-radius: 12px; /* گرد کردن گوشه‌های کادر */
+}
+
+.terminal p { /* انتخاب پاراگراف‌های داخل ترمینال */
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین */
+}
+
+
+/* تنظیمات منوی اصلی سایت */
+.navbar {
+    display: flex; /* لینک‌های منو را کنار هم قرار می‌دهد */
+    align-items: center; /* لینک‌ها را از نظر عمودی وسط‌چین می‌کند */
+    gap: 28px; /* بین لینک‌های منو ۲۸ پیکسل فاصله ایجاد می‌کند */
+}
+
+/* تنظیمات ظاهری لینک‌های منو */
+.navbar a {
+    font-size: 14px; /* اندازه نوشته منو */
+    color: #555b56; /* رنگ نوشته‌ها */
+    transition: 0.3s; /* تغییر رنگ را نرم و تدریجی می‌کند */
+}
+
+/* افکت هنگام رفتن موس روی لینک */
+.navbar a:hover {
+    color: #b17b50; /* هنگام حرکت موس رنگ لینک قهوه‌ای می‌شود */
+}
+
+/* طراحی بخش ترمینال */
+.terminal {
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی ترمینال */
+    color: #faf9f6; /* رنگ نوشته‌های ترمینال */
+    font-size: 13px; /* اندازه نوشته‌ها */
+}
+
+/* تنظیم پاراگراف‌های ترمینال */
+.terminal p {
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین نوشته‌ها */
+}
+
+/* پیام موفقیت ترمینال */
+.terminal-success {
+    color: #a8d5b4; /* رنگ سبز روشن برای پیام موفقیت */
+}
+
+/* طراحی نوار زیر کارت */
+.visual-caption {
+    background-color: #e9eee8; /* رنگ پس‌زمینه نوار */
+    padding: 20px 24px; /* فاصله داخلی نوار */
+    margin-top: 18px; /* فاصله از کارت بالایی */
+    border-radius: 14px; /* گرد کردن گوشه‌های نوار */
+    display: flex; /* قرار دادن محتوا در کنار هم */
+    justify-content: space-between; /* ایجاد فاصله بین متن و آیکون */
+    align-items: center; /* وسط‌چین کردن عمودی محتوا */
+}
+
+/* عنوان نوار زیر کارت */
+.visual-caption strong {
+    font-size: 15px; /* اندازه عنوان */
+    color: #263e35; /* رنگ عنوان */
+}
+
+/* توضیحات نوار زیر کارت */
+.visual-caption p {
+    font-size: 12px; /* اندازه نوشته توضیحات */
+    color: #777; /* رنگ خاکستری نوشته */
+    margin-top: 4px; /* فاصله از عنوان */
+}
+
+/* آیکون ترمینال زیر کارت */
+.terminal-icon {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ آیکون سفید */
+    padding: 12px; /* فاصله داخلی آیکون */
+    border-radius: 10px; /* گرد کردن گوشه‌های آیکون */
+}
+
+
+/* قرار دادن دکمه‌ها کنار یکدیگر */
+.hero-buttons {
+    display: flex; /* چیدمان دکمه‌ها در یک ردیف */
+    align-items: center; /* وسط‌چین کردن عمودی دکمه‌ها */
+    gap: 12px; /* فاصله بین دو دکمه */
+    margin-top: 25px; /* فاصله از متن بالایی */
+}
+
+/* تنظیمات مشترک دکمه‌ها */
+.btn {
+    display: inline-flex; /* قرار دادن متن و آیکون کنار هم */
+    align-items: center; /* وسط‌چین کردن متن و آیکون */
+    justify-content: center; /* وسط‌چین کردن محتوای دکمه */
+    gap: 10px; /* فاصله بین متن و آیکون */
+    padding: 12px 20px; /* فاصله داخلی دکمه */
+    border-radius: 10px; /* گرد کردن گوشه‌های دکمه */
+    font-size: 13px; /* اندازه نوشته */
+    font-weight: 600; /* ضخامت نوشته */
+    transition: 0.3s; /* نرم کردن افکت تغییرات */
+    border: 1px solid transparent; /* ایجاد حاشیه اولیه */
+}
+
+/* دکمه اصلی دیدن پروژه‌ها */
+.btn-primary {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ نوشته سفید */
+    border-color: #263e35; /* رنگ حاشیه */
+}
+
+/* تغییر ظاهر دکمه اصلی هنگام حرکت موس */
+.btn-primary:hover {
+    background-color: #3b5b4d; /* روشن‌تر شدن پس‌زمینه */
+}
+
+/* دکمه دریافت رزومه */
+.btn-secondary {
+    background-color: #ffffff; /* پس‌زمینه سفید */
+    color: #263e35; /* رنگ نوشته سبز تیره */
+    border-color: #deded7; /* حاشیه خاکستری روشن */
+}
+
+/* تغییر ظاهر دکمه دوم هنگام حرکت موس */
+.btn-secondary:hover {
+    border-color: #263e35; /* تیره‌تر شدن حاشیه */
+}
+
+  
+ /* بخش مهارت های برنامه نویسی */
+
+ 
+/* تنظیمات فونت */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #faf9f6;
+    color: #263e35;
+    line-height: 1.8;
+    direction: rtl; /* راست‌چین کردن صفحه فارسی */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* هدر سایت */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf9f6;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eae8e1;
+}
+
+/* لوگوی نام امیرحسین */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #263e35;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: #b17b50;
+    font-size: 22px;
+}
+
+/* منوی اصلی */
+
+.navbar a {
+    font-size: 14px;
+    color: #555b56;
+    transition: 0.3s;
+}
+
+/* افکت همگام رفتن موس روی لینک */
+
+.navbar a:hover  {
+    color: #b17b50;
+}
+
+/* بخش اصلی معرفی */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    direction: ltr;
+
+}
+
+.hero-visual {
+    width: 50%;
+    max-width: 560px;
+    direction: ltr;
+}
+
+.hero-content {
+    width: 50%;
+    direction: rtl; /* راست‌چین کردن متن معرفی */
+}
+
+/* کارت اصلی */
+
+.portfolio-card {
+    background-color: #ffffff;
+    border: 1px solid #e7e5df;
+    border-radius: 20px;
+    overflow: hidden;
+     box-shadow: 0 25px 60px rgba(38, 62, 53, 0.10); 
+}
+
+/* نوار بالای کارت */
+
+.portfolio-top {
+    background-color: #f1f0eb;
+    padding: 13px 20px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #777;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #b17b50;
+}
+
+.window-dots span:nth-child(2) {
+    background-color: #d7b58d;
+}
+
+.window-dots span:nth-child(3) {
+    background-color: #8caa94;
+}
+
+.portfolio-content {
+    padding: 30px;
+    min-height: 260px;
+    background-color: #faf9f6;
+}
+
+.mini-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-header strong {
+    font-size: 22px;
+    color: #263e35;
+}
+
+.mini-header nav {
+    display: flex;
+    gap: 15px;
+    font-size: 10px;
+    color: #777;
+
+}
+
+.mini-main {
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   margin-top: 45px;
+}
+
+.mini-text h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.mini-text p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.circle-shape {
+    width: 110px;
+    height: 110px;
+     background: linear-gradient(135deg, #263e35, #6d947c); /* طیف رنگی */
+    border-radius: 50%;           /* تبدیل مربع به دایره */
+    box-shadow: 0 10px 30px rgba(38, 62, 53, 0.2);
+}
+
+.terminal { /* انتخاب بخش ترمینال */
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی کادر */
+    color: #faf9f6; /* رنگ متن */
+    font-size: 13px; /* اندازه فونت */
+    border-radius: 12px; /* گرد کردن گوشه‌های کادر */
+}
+
+.terminal p { /* انتخاب پاراگراف‌های داخل ترمینال */
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین */
+}
+
+
+/* تنظیمات منوی اصلی سایت */
+.navbar {
+    display: flex; /* لینک‌های منو را کنار هم قرار می‌دهد */
+    align-items: center; /* لینک‌ها را از نظر عمودی وسط‌چین می‌کند */
+    gap: 28px; /* بین لینک‌های منو ۲۸ پیکسل فاصله ایجاد می‌کند */
+}
+
+/* تنظیمات ظاهری لینک‌های منو */
+.navbar a {
+    font-size: 14px; /* اندازه نوشته منو */
+    color: #555b56; /* رنگ نوشته‌ها */
+    transition: 0.3s; /* تغییر رنگ را نرم و تدریجی می‌کند */
+}
+
+/* افکت هنگام رفتن موس روی لینک */
+.navbar a:hover {
+    color: #b17b50; /* هنگام حرکت موس رنگ لینک قهوه‌ای می‌شود */
+}
+
+/* طراحی بخش ترمینال */
+.terminal {
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی ترمینال */
+    color: #faf9f6; /* رنگ نوشته‌های ترمینال */
+    font-size: 13px; /* اندازه نوشته‌ها */
+}
+
+/* تنظیم پاراگراف‌های ترمینال */
+.terminal p {
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین نوشته‌ها */
+}
+
+/* پیام موفقیت ترمینال */
+.terminal-success {
+    color: #a8d5b4; /* رنگ سبز روشن برای پیام موفقیت */
+}
+
+/* طراحی نوار زیر کارت */
+.visual-caption {
+    background-color: #e9eee8; /* رنگ پس‌زمینه نوار */
+    padding: 20px 24px; /* فاصله داخلی نوار */
+    margin-top: 18px; /* فاصله از کارت بالایی */
+    border-radius: 14px; /* گرد کردن گوشه‌های نوار */
+    display: flex; /* قرار دادن محتوا در کنار هم */
+    justify-content: space-between; /* ایجاد فاصله بین متن و آیکون */
+    align-items: center; /* وسط‌چین کردن عمودی محتوا */
+}
+
+/* عنوان نوار زیر کارت */
+.visual-caption strong {
+    font-size: 15px; /* اندازه عنوان */
+    color: #263e35; /* رنگ عنوان */
+}
+
+/* توضیحات نوار زیر کارت */
+.visual-caption p {
+    font-size: 12px; /* اندازه نوشته توضیحات */
+    color: #777; /* رنگ خاکستری نوشته */
+    margin-top: 4px; /* فاصله از عنوان */
+}
+
+/* آیکون ترمینال زیر کارت */
+.terminal-icon {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ آیکون سفید */
+    padding: 12px; /* فاصله داخلی آیکون */
+    border-radius: 10px; /* گرد کردن گوشه‌های آیکون */
+}
+
+
+/* قرار دادن دکمه‌ها کنار یکدیگر */
+.hero-buttons {
+    display: flex; /* چیدمان دکمه‌ها در یک ردیف */
+    align-items: center; /* وسط‌چین کردن عمودی دکمه‌ها */
+    gap: 12px; /* فاصله بین دو دکمه */
+    margin-top: 25px; /* فاصله از متن بالایی */
+}
+
+/* تنظیمات مشترک دکمه‌ها */
+.btn {
+    display: inline-flex; /* قرار دادن متن و آیکون کنار هم */
+    align-items: center; /* وسط‌چین کردن متن و آیکون */
+    justify-content: center; /* وسط‌چین کردن محتوای دکمه */
+    gap: 10px; /* فاصله بین متن و آیکون */
+    padding: 12px 20px; /* فاصله داخلی دکمه */
+    border-radius: 10px; /* گرد کردن گوشه‌های دکمه */
+    font-size: 13px; /* اندازه نوشته */
+    font-weight: 600; /* ضخامت نوشته */
+    transition: 0.3s; /* نرم کردن افکت تغییرات */
+    border: 1px solid transparent; /* ایجاد حاشیه اولیه */
+}
+
+/* دکمه اصلی دیدن پروژه‌ها */
+.btn-primary {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ نوشته سفید */
+    border-color: #263e35; /* رنگ حاشیه */
+}
+
+/* تغییر ظاهر دکمه اصلی هنگام حرکت موس */
+.btn-primary:hover {
+    background-color: #3b5b4d; /* روشن‌تر شدن پس‌زمینه */
+}
+
+/* دکمه دریافت رزومه */
+.btn-secondary {
+    background-color: #ffffff; /* پس‌زمینه سفید */
+    color: #263e35; /* رنگ نوشته سبز تیره */
+    border-color: #deded7; /* حاشیه خاکستری روشن */
+}
+
+/* تغییر ظاهر دکمه دوم هنگام حرکت موس */
+.btn-secondary:hover {
+    border-color: #263e35; /* تیره‌تر شدن حاشیه */
+}
+
+  
+
+/* تنظیمات فونت */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #faf9f6;
+    color: #263e35;
+    line-height: 1.8;
+    direction: rtl; /* راست‌چین کردن صفحه فارسی */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* هدر سایت */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf9f6;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eae8e1;
+}
+
+/* لوگوی نام امیرحسین */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #263e35;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: #b17b50;
+    font-size: 22px;
+}
+
+/* منوی اصلی */
+
+.navbar a {
+    font-size: 14px;
+    color: #555b56;
+    transition: 0.3s;
+}
+
+/* افکت همگام رفتن موس روی لینک */
+
+.navbar a:hover  {
+    color: #b17b50;
+}
+
+/* بخش اصلی معرفی */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    direction: ltr;
+
+}
+
+.hero-visual {
+    width: 50%;
+    max-width: 560px;
+    direction: ltr;
+}
+
+.hero-content {
+    width: 50%;
+    direction: rtl; /* راست‌چین کردن متن معرفی */
+}
+
+/* کارت اصلی */
+
+.portfolio-card {
+    background-color: #ffffff;
+    border: 1px solid #e7e5df;
+    border-radius: 20px;
+    overflow: hidden;
+     box-shadow: 0 25px 60px rgba(38, 62, 53, 0.10); 
+}
+
+/* نوار بالای کارت */
+
+.portfolio-top {
+    background-color: #f1f0eb;
+    padding: 13px 20px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #777;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #b17b50;
+}
+
+.window-dots span:nth-child(2) {
+    background-color: #d7b58d;
+}
+
+.window-dots span:nth-child(3) {
+    background-color: #8caa94;
+}
+
+.portfolio-content {
+    padding: 30px;
+    min-height: 260px;
+    background-color: #faf9f6;
+}
+
+.mini-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-header strong {
+    font-size: 22px;
+    color: #263e35;
+}
+
+.mini-header nav {
+    display: flex;
+    gap: 15px;
+    font-size: 10px;
+    color: #777;
+
+}
+
+.mini-main {
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   margin-top: 45px;
+}
+
+.mini-text h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.mini-text p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.circle-shape {
+    width: 110px;
+    height: 110px;
+     background: linear-gradient(135deg, #263e35, #6d947c); /* طیف رنگی */
+    border-radius: 50%;           /* تبدیل مربع به دایره */
+    box-shadow: 0 10px 30px rgba(38, 62, 53, 0.2);
+}
+
+.terminal { /* انتخاب بخش ترمینال */
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی کادر */
+    color: #faf9f6; /* رنگ متن */
+    font-size: 13px; /* اندازه فونت */
+    border-radius: 12px; /* گرد کردن گوشه‌های کادر */
+}
+
+.terminal p { /* انتخاب پاراگراف‌های داخل ترمینال */
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین */
+}
+
+
+/* تنظیمات منوی اصلی سایت */
+.navbar {
+    display: flex; /* لینک‌های منو را کنار هم قرار می‌دهد */
+    align-items: center; /* لینک‌ها را از نظر عمودی وسط‌چین می‌کند */
+    gap: 28px; /* بین لینک‌های منو ۲۸ پیکسل فاصله ایجاد می‌کند */
+}
+
+/* تنظیمات ظاهری لینک‌های منو */
+.navbar a {
+    font-size: 14px; /* اندازه نوشته منو */
+    color: #555b56; /* رنگ نوشته‌ها */
+    transition: 0.3s; /* تغییر رنگ را نرم و تدریجی می‌کند */
+}
+
+/* افکت هنگام رفتن موس روی لینک */
+.navbar a:hover {
+    color: #b17b50; /* هنگام حرکت موس رنگ لینک قهوه‌ای می‌شود */
+}
+
+/* طراحی بخش ترمینال */
+.terminal {
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی ترمینال */
+    color: #faf9f6; /* رنگ نوشته‌های ترمینال */
+    font-size: 13px; /* اندازه نوشته‌ها */
+}
+
+/* تنظیم پاراگراف‌های ترمینال */
+.terminal p {
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین نوشته‌ها */
+}
+
+/* پیام موفقیت ترمینال */
+.terminal-success {
+    color: #a8d5b4; /* رنگ سبز روشن برای پیام موفقیت */
+}
+
+/* طراحی نوار زیر کارت */
+.visual-caption {
+    background-color: #e9eee8; /* رنگ پس‌زمینه نوار */
+    padding: 20px 24px; /* فاصله داخلی نوار */
+    margin-top: 18px; /* فاصله از کارت بالایی */
+    border-radius: 14px; /* گرد کردن گوشه‌های نوار */
+    display: flex; /* قرار دادن محتوا در کنار هم */
+    justify-content: space-between; /* ایجاد فاصله بین متن و آیکون */
+    align-items: center; /* وسط‌چین کردن عمودی محتوا */
+}
+
+/* عنوان نوار زیر کارت */
+.visual-caption strong {
+    font-size: 15px; /* اندازه عنوان */
+    color: #263e35; /* رنگ عنوان */
+}
+
+/* توضیحات نوار زیر کارت */
+.visual-caption p {
+    font-size: 12px; /* اندازه نوشته توضیحات */
+    color: #777; /* رنگ خاکستری نوشته */
+    margin-top: 4px; /* فاصله از عنوان */
+}
+
+/* آیکون ترمینال زیر کارت */
+.terminal-icon {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ آیکون سفید */
+    padding: 12px; /* فاصله داخلی آیکون */
+    border-radius: 10px; /* گرد کردن گوشه‌های آیکون */
+}
+
+
+/* قرار دادن دکمه‌ها کنار یکدیگر */
+.hero-buttons {
+    display: flex; /* چیدمان دکمه‌ها در یک ردیف */
+    align-items: center; /* وسط‌چین کردن عمودی دکمه‌ها */
+    gap: 12px; /* فاصله بین دو دکمه */
+    margin-top: 25px; /* فاصله از متن بالایی */
+}
+
+/* تنظیمات مشترک دکمه‌ها */
+.btn {
+    display: inline-flex; /* قرار دادن متن و آیکون کنار هم */
+    align-items: center; /* وسط‌چین کردن متن و آیکون */
+    justify-content: center; /* وسط‌چین کردن محتوای دکمه */
+    gap: 10px; /* فاصله بین متن و آیکون */
+    padding: 12px 20px; /* فاصله داخلی دکمه */
+    border-radius: 10px; /* گرد کردن گوشه‌های دکمه */
+    font-size: 13px; /* اندازه نوشته */
+    font-weight: 600; /* ضخامت نوشته */
+    transition: 0.3s; /* نرم کردن افکت تغییرات */
+    border: 1px solid transparent; /* ایجاد حاشیه اولیه */
+}
+
+/* دکمه اصلی دیدن پروژه‌ها */
+.btn-primary {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ نوشته سفید */
+    border-color: #263e35; /* رنگ حاشیه */
+}
+
+/* تغییر ظاهر دکمه اصلی هنگام حرکت موس */
+.btn-primary:hover {
+    background-color: #3b5b4d; /* روشن‌تر شدن پس‌زمینه */
+}
+
+/* دکمه دریافت رزومه */
+.btn-secondary {
+    background-color: #ffffff; /* پس‌زمینه سفید */
+    color: #263e35; /* رنگ نوشته سبز تیره */
+    border-color: #deded7; /* حاشیه خاکستری روشن */
+}
+
+/* تغییر ظاهر دکمه دوم هنگام حرکت موس */
+.btn-secondary:hover {
+    border-color: #263e35; /* تیره‌تر شدن حاشیه */
+}
+
+  
+
+/* تنظیمات فونت */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #faf9f6;
+    color: #263e35;
+    line-height: 1.8;
+    direction: rtl; /* راست‌چین کردن صفحه فارسی */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* هدر سایت */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf9f6;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eae8e1;
+}
+
+/* لوگوی نام امیرحسین */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #263e35;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: #b17b50;
+    font-size: 22px;
+}
+
+/* منوی اصلی */
+
+.navbar a {
+    font-size: 14px;
+    color: #555b56;
+    transition: 0.3s;
+}
+
+/* افکت همگام رفتن موس روی لینک */
+
+.navbar a:hover  {
+    color: #b17b50;
+}
+
+/* بخش اصلی معرفی */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    direction: ltr;
+
+}
+
+.hero-visual {
+    width: 50%;
+    max-width: 560px;
+    direction: ltr;
+}
+
+.hero-content {
+    width: 50%;
+    direction: rtl; /* راست‌چین کردن متن معرفی */
+}
+
+/* کارت اصلی */
+
+.portfolio-card {
+    background-color: #ffffff;
+    border: 1px solid #e7e5df;
+    border-radius: 20px;
+    overflow: hidden;
+     box-shadow: 0 25px 60px rgba(38, 62, 53, 0.10); 
+}
+
+/* نوار بالای کارت */
+
+.portfolio-top {
+    background-color: #f1f0eb;
+    padding: 13px 20px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #777;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #b17b50;
+}
+
+.window-dots span:nth-child(2) {
+    background-color: #d7b58d;
+}
+
+.window-dots span:nth-child(3) {
+    background-color: #8caa94;
+}
+
+.portfolio-content {
+    padding: 30px;
+    min-height: 260px;
+    background-color: #faf9f6;
+}
+
+.mini-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-header strong {
+    font-size: 22px;
+    color: #263e35;
+}
+
+.mini-header nav {
+    display: flex;
+    gap: 15px;
+    font-size: 10px;
+    color: #777;
+
+}
+
+.mini-main {
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   margin-top: 45px;
+}
+
+.mini-text h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.mini-text p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.circle-shape {
+    width: 110px;
+    height: 110px;
+     background: linear-gradient(135deg, #263e35, #6d947c); /* طیف رنگی */
+    border-radius: 50%;           /* تبدیل مربع به دایره */
+    box-shadow: 0 10px 30px rgba(38, 62, 53, 0.2);
+}
+
+.terminal { /* انتخاب بخش ترمینال */
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی کادر */
+    color: #faf9f6; /* رنگ متن */
+    font-size: 13px; /* اندازه فونت */
+    border-radius: 12px; /* گرد کردن گوشه‌های کادر */
+}
+
+.terminal p { /* انتخاب پاراگراف‌های داخل ترمینال */
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین */
+}
+
+
+/* تنظیمات منوی اصلی سایت */
+.navbar {
+    display: flex; /* لینک‌های منو را کنار هم قرار می‌دهد */
+    align-items: center; /* لینک‌ها را از نظر عمودی وسط‌چین می‌کند */
+    gap: 28px; /* بین لینک‌های منو ۲۸ پیکسل فاصله ایجاد می‌کند */
+}
+
+/* تنظیمات ظاهری لینک‌های منو */
+.navbar a {
+    font-size: 14px; /* اندازه نوشته منو */
+    color: #555b56; /* رنگ نوشته‌ها */
+    transition: 0.3s; /* تغییر رنگ را نرم و تدریجی می‌کند */
+}
+
+/* افکت هنگام رفتن موس روی لینک */
+.navbar a:hover {
+    color: #b17b50; /* هنگام حرکت موس رنگ لینک قهوه‌ای می‌شود */
+}
+
+/* طراحی بخش ترمینال */
+.terminal {
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی ترمینال */
+    color: #faf9f6; /* رنگ نوشته‌های ترمینال */
+    font-size: 13px; /* اندازه نوشته‌ها */
+}
+
+/* تنظیم پاراگراف‌های ترمینال */
+.terminal p {
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین نوشته‌ها */
+}
+
+/* پیام موفقیت ترمینال */
+.terminal-success {
+    color: #a8d5b4; /* رنگ سبز روشن برای پیام موفقیت */
+}
+
+/* طراحی نوار زیر کارت */
+.visual-caption {
+    background-color: #e9eee8; /* رنگ پس‌زمینه نوار */
+    padding: 20px 24px; /* فاصله داخلی نوار */
+    margin-top: 18px; /* فاصله از کارت بالایی */
+    border-radius: 14px; /* گرد کردن گوشه‌های نوار */
+    display: flex; /* قرار دادن محتوا در کنار هم */
+    justify-content: space-between; /* ایجاد فاصله بین متن و آیکون */
+    align-items: center; /* وسط‌چین کردن عمودی محتوا */
+}
+
+/* عنوان نوار زیر کارت */
+.visual-caption strong {
+    font-size: 15px; /* اندازه عنوان */
+    color: #263e35; /* رنگ عنوان */
+}
+
+/* توضیحات نوار زیر کارت */
+.visual-caption p {
+    font-size: 12px; /* اندازه نوشته توضیحات */
+    color: #777; /* رنگ خاکستری نوشته */
+    margin-top: 4px; /* فاصله از عنوان */
+}
+
+/* آیکون ترمینال زیر کارت */
+.terminal-icon {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ آیکون سفید */
+    padding: 12px; /* فاصله داخلی آیکون */
+    border-radius: 10px; /* گرد کردن گوشه‌های آیکون */
+}
+
+
+/* قرار دادن دکمه‌ها کنار یکدیگر */
+.hero-buttons {
+    display: flex; /* چیدمان دکمه‌ها در یک ردیف */
+    align-items: center; /* وسط‌چین کردن عمودی دکمه‌ها */
+    gap: 12px; /* فاصله بین دو دکمه */
+    margin-top: 25px; /* فاصله از متن بالایی */
+}
+
+/* تنظیمات مشترک دکمه‌ها */
+.btn {
+    display: inline-flex; /* قرار دادن متن و آیکون کنار هم */
+    align-items: center; /* وسط‌چین کردن متن و آیکون */
+    justify-content: center; /* وسط‌چین کردن محتوای دکمه */
+    gap: 10px; /* فاصله بین متن و آیکون */
+    padding: 12px 20px; /* فاصله داخلی دکمه */
+    border-radius: 10px; /* گرد کردن گوشه‌های دکمه */
+    font-size: 13px; /* اندازه نوشته */
+    font-weight: 600; /* ضخامت نوشته */
+    transition: 0.3s; /* نرم کردن افکت تغییرات */
+    border: 1px solid transparent; /* ایجاد حاشیه اولیه */
+}
+
+/* دکمه اصلی دیدن پروژه‌ها */
+.btn-primary {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ نوشته سفید */
+    border-color: #263e35; /* رنگ حاشیه */
+}
+
+/* تغییر ظاهر دکمه اصلی هنگام حرکت موس */
+.btn-primary:hover {
+    background-color: #3b5b4d; /* روشن‌تر شدن پس‌زمینه */
+}
+
+/* دکمه دریافت رزومه */
+.btn-secondary {
+    background-color: #ffffff; /* پس‌زمینه سفید */
+    color: #263e35; /* رنگ نوشته سبز تیره */
+    border-color: #deded7; /* حاشیه خاکستری روشن */
+}
+
+/* تغییر ظاهر دکمه دوم هنگام حرکت موس */
+.btn-secondary:hover {
+    border-color: #263e35; /* تیره‌تر شدن حاشیه */
+}
+
+  
+
+/* تنظیمات فونت */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #faf9f6;
+    color: #263e35;
+    line-height: 1.8;
+    direction: rtl; /* راست‌چین کردن صفحه فارسی */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* هدر سایت */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf9f6;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eae8e1;
+}
+
+/* لوگوی نام امیرحسین */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #263e35;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: #b17b50;
+    font-size: 22px;
+}
+
+/* منوی اصلی */
+
+.navbar a {
+    font-size: 14px;
+    color: #555b56;
+    transition: 0.3s;
+}
+
+/* افکت همگام رفتن موس روی لینک */
+
+.navbar a:hover  {
+    color: #b17b50;
+}
+
+/* بخش اصلی معرفی */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    direction: ltr;
+
+}
+
+.hero-visual {
+    width: 50%;
+    max-width: 560px;
+    direction: ltr;
+}
+
+.hero-content {
+    width: 50%;
+    direction: rtl; /* راست‌چین کردن متن معرفی */
+}
+
+/* کارت اصلی */
+
+.portfolio-card {
+    background-color: #ffffff;
+    border: 1px solid #e7e5df;
+    border-radius: 20px;
+    overflow: hidden;
+     box-shadow: 0 25px 60px rgba(38, 62, 53, 0.10); 
+}
+
+/* نوار بالای کارت */
+
+.portfolio-top {
+    background-color: #f1f0eb;
+    padding: 13px 20px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #777;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #b17b50;
+}
+
+.window-dots span:nth-child(2) {
+    background-color: #d7b58d;
+}
+
+.window-dots span:nth-child(3) {
+    background-color: #8caa94;
+}
+
+.portfolio-content {
+    padding: 30px;
+    min-height: 260px;
+    background-color: #faf9f6;
+}
+
+.mini-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-header strong {
+    font-size: 22px;
+    color: #263e35;
+}
+
+.mini-header nav {
+    display: flex;
+    gap: 15px;
+    font-size: 10px;
+    color: #777;
+
+}
+
+.mini-main {
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   margin-top: 45px;
+}
+
+.mini-text h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.mini-text p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.circle-shape {
+    width: 110px;
+    height: 110px;
+     background: linear-gradient(135deg, #263e35, #6d947c); /* طیف رنگی */
+    border-radius: 50%;           /* تبدیل مربع به دایره */
+    box-shadow: 0 10px 30px rgba(38, 62, 53, 0.2);
+}
+
+.terminal { /* انتخاب بخش ترمینال */
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی کادر */
+    color: #faf9f6; /* رنگ متن */
+    font-size: 13px; /* اندازه فونت */
+    border-radius: 12px; /* گرد کردن گوشه‌های کادر */
+}
+
+.terminal p { /* انتخاب پاراگراف‌های داخل ترمینال */
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین */
+}
+
+
+/* تنظیمات منوی اصلی سایت */
+.navbar {
+    display: flex; /* لینک‌های منو را کنار هم قرار می‌دهد */
+    align-items: center; /* لینک‌ها را از نظر عمودی وسط‌چین می‌کند */
+    gap: 28px; /* بین لینک‌های منو ۲۸ پیکسل فاصله ایجاد می‌کند */
+}
+
+/* تنظیمات ظاهری لینک‌های منو */
+.navbar a {
+    font-size: 14px; /* اندازه نوشته منو */
+    color: #555b56; /* رنگ نوشته‌ها */
+    transition: 0.3s; /* تغییر رنگ را نرم و تدریجی می‌کند */
+}
+
+/* افکت هنگام رفتن موس روی لینک */
+.navbar a:hover {
+    color: #b17b50; /* هنگام حرکت موس رنگ لینک قهوه‌ای می‌شود */
+}
+
+/* طراحی بخش ترمینال */
+.terminal {
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی ترمینال */
+    color: #faf9f6; /* رنگ نوشته‌های ترمینال */
+    font-size: 13px; /* اندازه نوشته‌ها */
+}
+
+/* تنظیم پاراگراف‌های ترمینال */
+.terminal p {
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین نوشته‌ها */
+}
+
+/* پیام موفقیت ترمینال */
+.terminal-success {
+    color: #a8d5b4; /* رنگ سبز روشن برای پیام موفقیت */
+}
+
+/* طراحی نوار زیر کارت */
+.visual-caption {
+    background-color: #e9eee8; /* رنگ پس‌زمینه نوار */
+    padding: 20px 24px; /* فاصله داخلی نوار */
+    margin-top: 18px; /* فاصله از کارت بالایی */
+    border-radius: 14px; /* گرد کردن گوشه‌های نوار */
+    display: flex; /* قرار دادن محتوا در کنار هم */
+    justify-content: space-between; /* ایجاد فاصله بین متن و آیکون */
+    align-items: center; /* وسط‌چین کردن عمودی محتوا */
+}
+
+/* عنوان نوار زیر کارت */
+.visual-caption strong {
+    font-size: 15px; /* اندازه عنوان */
+    color: #263e35; /* رنگ عنوان */
+}
+
+/* توضیحات نوار زیر کارت */
+.visual-caption p {
+    font-size: 12px; /* اندازه نوشته توضیحات */
+    color: #777; /* رنگ خاکستری نوشته */
+    margin-top: 4px; /* فاصله از عنوان */
+}
+
+/* آیکون ترمینال زیر کارت */
+.terminal-icon {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ آیکون سفید */
+    padding: 12px; /* فاصله داخلی آیکون */
+    border-radius: 10px; /* گرد کردن گوشه‌های آیکون */
+}
+
+
+/* قرار دادن دکمه‌ها کنار یکدیگر */
+.hero-buttons {
+    display: flex; /* چیدمان دکمه‌ها در یک ردیف */
+    align-items: center; /* وسط‌چین کردن عمودی دکمه‌ها */
+    gap: 12px; /* فاصله بین دو دکمه */
+    margin-top: 25px; /* فاصله از متن بالایی */
+}
+
+/* تنظیمات مشترک دکمه‌ها */
+.btn {
+    display: inline-flex; /* قرار دادن متن و آیکون کنار هم */
+    align-items: center; /* وسط‌چین کردن متن و آیکون */
+    justify-content: center; /* وسط‌چین کردن محتوای دکمه */
+    gap: 10px; /* فاصله بین متن و آیکون */
+    padding: 12px 20px; /* فاصله داخلی دکمه */
+    border-radius: 10px; /* گرد کردن گوشه‌های دکمه */
+    font-size: 13px; /* اندازه نوشته */
+    font-weight: 600; /* ضخامت نوشته */
+    transition: 0.3s; /* نرم کردن افکت تغییرات */
+    border: 1px solid transparent; /* ایجاد حاشیه اولیه */
+}
+
+/* دکمه اصلی دیدن پروژه‌ها */
+.btn-primary {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ نوشته سفید */
+    border-color: #263e35; /* رنگ حاشیه */
+}
+
+/* تغییر ظاهر دکمه اصلی هنگام حرکت موس */
+.btn-primary:hover {
+    background-color: #3b5b4d; /* روشن‌تر شدن پس‌زمینه */
+}
+
+/* دکمه دریافت رزومه */
+.btn-secondary {
+    background-color: #ffffff; /* پس‌زمینه سفید */
+    color: #263e35; /* رنگ نوشته سبز تیره */
+    border-color: #deded7; /* حاشیه خاکستری روشن */
+}
+
+/* تغییر ظاهر دکمه دوم هنگام حرکت موس */
+.btn-secondary:hover {
+    border-color: #263e35; /* تیره‌تر شدن حاشیه */
+}
+
+  
+
+/* تنظیمات فونت */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #faf9f6;
+    color: #263e35;
+    line-height: 1.8;
+    direction: rtl; /* راست‌چین کردن صفحه فارسی */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* هدر سایت */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf9f6;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eae8e1;
+}
+
+/* لوگوی نام امیرحسین */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #263e35;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: #b17b50;
+    font-size: 22px;
+}
+
+/* منوی اصلی */
+
+.navbar a {
+    font-size: 14px;
+    color: #555b56;
+    transition: 0.3s;
+}
+
+/* افکت همگام رفتن موس روی لینک */
+
+.navbar a:hover  {
+    color: #b17b50;
+}
+
+/* بخش اصلی معرفی */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    direction: ltr;
+
+}
+
+.hero-visual {
+    width: 50%;
+    max-width: 560px;
+    direction: ltr;
+}
+
+.hero-content {
+    width: 50%;
+    direction: rtl; /* راست‌چین کردن متن معرفی */
+}
+
+/* کارت اصلی */
+
+.portfolio-card {
+    background-color: #ffffff;
+    border: 1px solid #e7e5df;
+    border-radius: 20px;
+    overflow: hidden;
+     box-shadow: 0 25px 60px rgba(38, 62, 53, 0.10); 
+}
+
+/* نوار بالای کارت */
+
+.portfolio-top {
+    background-color: #f1f0eb;
+    padding: 13px 20px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #777;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #b17b50;
+}
+
+.window-dots span:nth-child(2) {
+    background-color: #d7b58d;
+}
+
+.window-dots span:nth-child(3) {
+    background-color: #8caa94;
+}
+
+.portfolio-content {
+    padding: 30px;
+    min-height: 260px;
+    background-color: #faf9f6;
+}
+
+.mini-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-header strong {
+    font-size: 22px;
+    color: #263e35;
+}
+
+.mini-header nav {
+    display: flex;
+    gap: 15px;
+    font-size: 10px;
+    color: #777;
+
+}
+
+.mini-main {
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   margin-top: 45px;
+}
+
+.mini-text h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.mini-text p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.circle-shape {
+    width: 110px;
+    height: 110px;
+     background: linear-gradient(135deg, #263e35, #6d947c); /* طیف رنگی */
+    border-radius: 50%;           /* تبدیل مربع به دایره */
+    box-shadow: 0 10px 30px rgba(38, 62, 53, 0.2);
+}
+
+.terminal { /* انتخاب بخش ترمینال */
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی کادر */
+    color: #faf9f6; /* رنگ متن */
+    font-size: 13px; /* اندازه فونت */
+    border-radius: 12px; /* گرد کردن گوشه‌های کادر */
+}
+
+.terminal p { /* انتخاب پاراگراف‌های داخل ترمینال */
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین */
+}
+
+
+/* تنظیمات منوی اصلی سایت */
+.navbar {
+    display: flex; /* لینک‌های منو را کنار هم قرار می‌دهد */
+    align-items: center; /* لینک‌ها را از نظر عمودی وسط‌چین می‌کند */
+    gap: 28px; /* بین لینک‌های منو ۲۸ پیکسل فاصله ایجاد می‌کند */
+}
+
+/* تنظیمات ظاهری لینک‌های منو */
+.navbar a {
+    font-size: 14px; /* اندازه نوشته منو */
+    color: #555b56; /* رنگ نوشته‌ها */
+    transition: 0.3s; /* تغییر رنگ را نرم و تدریجی می‌کند */
+}
+
+/* افکت هنگام رفتن موس روی لینک */
+.navbar a:hover {
+    color: #b17b50; /* هنگام حرکت موس رنگ لینک قهوه‌ای می‌شود */
+}
+
+/* طراحی بخش ترمینال */
+.terminal {
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی ترمینال */
+    color: #faf9f6; /* رنگ نوشته‌های ترمینال */
+    font-size: 13px; /* اندازه نوشته‌ها */
+}
+
+/* تنظیم پاراگراف‌های ترمینال */
+.terminal p {
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین نوشته‌ها */
+}
+
+/* پیام موفقیت ترمینال */
+.terminal-success {
+    color: #a8d5b4; /* رنگ سبز روشن برای پیام موفقیت */
+}
+
+/* طراحی نوار زیر کارت */
+.visual-caption {
+    background-color: #e9eee8; /* رنگ پس‌زمینه نوار */
+    padding: 20px 24px; /* فاصله داخلی نوار */
+    margin-top: 18px; /* فاصله از کارت بالایی */
+    border-radius: 14px; /* گرد کردن گوشه‌های نوار */
+    display: flex; /* قرار دادن محتوا در کنار هم */
+    justify-content: space-between; /* ایجاد فاصله بین متن و آیکون */
+    align-items: center; /* وسط‌چین کردن عمودی محتوا */
+}
+
+/* عنوان نوار زیر کارت */
+.visual-caption strong {
+    font-size: 15px; /* اندازه عنوان */
+    color: #263e35; /* رنگ عنوان */
+}
+
+/* توضیحات نوار زیر کارت */
+.visual-caption p {
+    font-size: 12px; /* اندازه نوشته توضیحات */
+    color: #777; /* رنگ خاکستری نوشته */
+    margin-top: 4px; /* فاصله از عنوان */
+}
+
+/* آیکون ترمینال زیر کارت */
+.terminal-icon {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ آیکون سفید */
+    padding: 12px; /* فاصله داخلی آیکون */
+    border-radius: 10px; /* گرد کردن گوشه‌های آیکون */
+}
+
+
+/* قرار دادن دکمه‌ها کنار یکدیگر */
+.hero-buttons {
+    display: flex; /* چیدمان دکمه‌ها در یک ردیف */
+    align-items: center; /* وسط‌چین کردن عمودی دکمه‌ها */
+    gap: 12px; /* فاصله بین دو دکمه */
+    margin-top: 25px; /* فاصله از متن بالایی */
+}
+
+/* تنظیمات مشترک دکمه‌ها */
+.btn {
+    display: inline-flex; /* قرار دادن متن و آیکون کنار هم */
+    align-items: center; /* وسط‌چین کردن متن و آیکون */
+    justify-content: center; /* وسط‌چین کردن محتوای دکمه */
+    gap: 10px; /* فاصله بین متن و آیکون */
+    padding: 12px 20px; /* فاصله داخلی دکمه */
+    border-radius: 10px; /* گرد کردن گوشه‌های دکمه */
+    font-size: 13px; /* اندازه نوشته */
+    font-weight: 600; /* ضخامت نوشته */
+    transition: 0.3s; /* نرم کردن افکت تغییرات */
+    border: 1px solid transparent; /* ایجاد حاشیه اولیه */
+}
+
+/* دکمه اصلی دیدن پروژه‌ها */
+.btn-primary {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ نوشته سفید */
+    border-color: #263e35; /* رنگ حاشیه */
+}
+
+/* تغییر ظاهر دکمه اصلی هنگام حرکت موس */
+.btn-primary:hover {
+    background-color: #3b5b4d; /* روشن‌تر شدن پس‌زمینه */
+}
+
+/* دکمه دریافت رزومه */
+.btn-secondary {
+    background-color: #ffffff; /* پس‌زمینه سفید */
+    color: #263e35; /* رنگ نوشته سبز تیره */
+    border-color: #deded7; /* حاشیه خاکستری روشن */
+}
+
+/* تغییر ظاهر دکمه دوم هنگام حرکت موس */
+.btn-secondary:hover {
+    border-color: #263e35; /* تیره‌تر شدن حاشیه */
+}
+
+  
+
+/* تنظیمات فونت */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #faf9f6;
+    color: #263e35;
+    line-height: 1.8;
+    direction: rtl; /* راست‌چین کردن صفحه فارسی */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* هدر سایت */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf9f6;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eae8e1;
+}
+
+/* لوگوی نام امیرحسین */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #263e35;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: #b17b50;
+    font-size: 22px;
+}
+
+/* منوی اصلی */
+
+.navbar a {
+    font-size: 14px;
+    color: #555b56;
+    transition: 0.3s;
+}
+
+/* افکت همگام رفتن موس روی لینک */
+
+.navbar a:hover  {
+    color: #b17b50;
+}
+
+/* بخش اصلی معرفی */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    direction: ltr;
+
+}
+
+.hero-visual {
+    width: 50%;
+    max-width: 560px;
+    direction: ltr;
+}
+
+.hero-content {
+    width: 50%;
+    direction: rtl; /* راست‌چین کردن متن معرفی */
+}
+
+/* کارت اصلی */
+
+.portfolio-card {
+    background-color: #ffffff;
+    border: 1px solid #e7e5df;
+    border-radius: 20px;
+    overflow: hidden;
+     box-shadow: 0 25px 60px rgba(38, 62, 53, 0.10); 
+}
+
+/* نوار بالای کارت */
+
+.portfolio-top {
+    background-color: #f1f0eb;
+    padding: 13px 20px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #777;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #b17b50;
+}
+
+.window-dots span:nth-child(2) {
+    background-color: #d7b58d;
+}
+
+.window-dots span:nth-child(3) {
+    background-color: #8caa94;
+}
+
+.portfolio-content {
+    padding: 30px;
+    min-height: 260px;
+    background-color: #faf9f6;
+}
+
+.mini-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-header strong {
+    font-size: 22px;
+    color: #263e35;
+}
+
+.mini-header nav {
+    display: flex;
+    gap: 15px;
+    font-size: 10px;
+    color: #777;
+
+}
+
+.mini-main {
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   margin-top: 45px;
+}
+
+.mini-text h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.mini-text p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.circle-shape {
+    width: 110px;
+    height: 110px;
+     background: linear-gradient(135deg, #263e35, #6d947c); /* طیف رنگی */
+    border-radius: 50%;           /* تبدیل مربع به دایره */
+    box-shadow: 0 10px 30px rgba(38, 62, 53, 0.2);
+}
+
+.terminal { /* انتخاب بخش ترمینال */
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی کادر */
+    color: #faf9f6; /* رنگ متن */
+    font-size: 13px; /* اندازه فونت */
+    border-radius: 12px; /* گرد کردن گوشه‌های کادر */
+}
+
+.terminal p { /* انتخاب پاراگراف‌های داخل ترمینال */
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین */
+}
+
+
+/* تنظیمات منوی اصلی سایت */
+.navbar {
+    display: flex; /* لینک‌های منو را کنار هم قرار می‌دهد */
+    align-items: center; /* لینک‌ها را از نظر عمودی وسط‌چین می‌کند */
+    gap: 28px; /* بین لینک‌های منو ۲۸ پیکسل فاصله ایجاد می‌کند */
+}
+
+/* تنظیمات ظاهری لینک‌های منو */
+.navbar a {
+    font-size: 14px; /* اندازه نوشته منو */
+    color: #555b56; /* رنگ نوشته‌ها */
+    transition: 0.3s; /* تغییر رنگ را نرم و تدریجی می‌کند */
+}
+
+/* افکت هنگام رفتن موس روی لینک */
+.navbar a:hover {
+    color: #b17b50; /* هنگام حرکت موس رنگ لینک قهوه‌ای می‌شود */
+}
+
+/* طراحی بخش ترمینال */
+.terminal {
+    background-color: #263e35; /* رنگ پس‌زمینه سبز تیره */
+    padding: 18px 22px; /* فاصله داخلی ترمینال */
+    color: #faf9f6; /* رنگ نوشته‌های ترمینال */
+    font-size: 13px; /* اندازه نوشته‌ها */
+}
+
+/* تنظیم پاراگراف‌های ترمینال */
+.terminal p {
+    margin: 4px 0; /* فاصله بیرونی بالا و پایین نوشته‌ها */
+}
+
+/* پیام موفقیت ترمینال */
+.terminal-success {
+    color: #a8d5b4; /* رنگ سبز روشن برای پیام موفقیت */
+}
+
+/* طراحی نوار زیر کارت */
+.visual-caption {
+    background-color: #e9eee8; /* رنگ پس‌زمینه نوار */
+    padding: 20px 24px; /* فاصله داخلی نوار */
+    margin-top: 18px; /* فاصله از کارت بالایی */
+    border-radius: 14px; /* گرد کردن گوشه‌های نوار */
+    display: flex; /* قرار دادن محتوا در کنار هم */
+    justify-content: space-between; /* ایجاد فاصله بین متن و آیکون */
+    align-items: center; /* وسط‌چین کردن عمودی محتوا */
+}
+
+/* عنوان نوار زیر کارت */
+.visual-caption strong {
+    font-size: 15px; /* اندازه عنوان */
+    color: #263e35; /* رنگ عنوان */
+}
+
+/* توضیحات نوار زیر کارت */
+.visual-caption p {
+    font-size: 12px; /* اندازه نوشته توضیحات */
+    color: #777; /* رنگ خاکستری نوشته */
+    margin-top: 4px; /* فاصله از عنوان */
+}
+
+/* آیکون ترمینال زیر کارت */
+.terminal-icon {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ آیکون سفید */
+    padding: 12px; /* فاصله داخلی آیکون */
+    border-radius: 10px; /* گرد کردن گوشه‌های آیکون */
+}
+
+
+/* قرار دادن دکمه‌ها کنار یکدیگر */
+.hero-buttons {
+    display: flex; /* چیدمان دکمه‌ها در یک ردیف */
+    align-items: center; /* وسط‌چین کردن عمودی دکمه‌ها */
+    gap: 12px; /* فاصله بین دو دکمه */
+    margin-top: 25px; /* فاصله از متن بالایی */
+}
+
+/* تنظیمات مشترک دکمه‌ها */
+.btn {
+    display: inline-flex; /* قرار دادن متن و آیکون کنار هم */
+    align-items: center; /* وسط‌چین کردن متن و آیکون */
+    justify-content: center; /* وسط‌چین کردن محتوای دکمه */
+    gap: 10px; /* فاصله بین متن و آیکون */
+    padding: 12px 20px; /* فاصله داخلی دکمه */
+    border-radius: 10px; /* گرد کردن گوشه‌های دکمه */
+    font-size: 13px; /* اندازه نوشته */
+    font-weight: 600; /* ضخامت نوشته */
+    transition: 0.3s; /* نرم کردن افکت تغییرات */
+    border: 1px solid transparent; /* ایجاد حاشیه اولیه */
+}
+
+/* دکمه اصلی دیدن پروژه‌ها */
+.btn-primary {
+    background-color: #263e35; /* پس‌زمینه سبز تیره */
+    color: #ffffff; /* رنگ نوشته سفید */
+    border-color: #263e35; /* رنگ حاشیه */
+}
+
+/* تغییر ظاهر دکمه اصلی هنگام حرکت موس */
+.btn-primary:hover {
+    background-color: #3b5b4d; /* روشن‌تر شدن پس‌زمینه */
+}
+
+/* دکمه دریافت رزومه */
+.btn-secondary {
+    background-color: #ffffff; /* پس‌زمینه سفید */
+    color: #263e35; /* رنگ نوشته سبز تیره */
+    border-color: #deded7; /* حاشیه خاکستری روشن */
+}
+
+/* تغییر ظاهر دکمه دوم هنگام حرکت موس */
+.btn-secondary:hover {
+    border-color: #263e35; /* تیره‌تر شدن حاشیه */
+}
+
+  
+.skills {
+    padding: 45px 8%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    border-top: 1px solid #eae8e1;
+    border-bottom: 1px solid #eae8e1;
+
+}
+
+.skill-item {
+    background-color: #ffffff;
+    border: 1px solid;
+    border-radius: 12px ;
+    padding: 22px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-item strong {
+    font-size: 17px;
+    color: #263e35;
+    font-weight: 700;
+}
+
+.skill-item:hover {
+    transform: translateY(-5px); /* حرکت کارت به سمت بالا */
+    border-color: #b17b50; /* تغییر رنگ حاشیه به قهوه‌ای */
+    box-shadow: 0 10px 25px rgba(38, 62, 53, 0.08); /* ایجاد سایه ظریف */
+}
+
+.skills-description {
+    grid-column: 1/ -1;
+    text-align: center;
+    color:#777;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.projects {
+    padding: 90px 8%;
+    background-color: #f3f2ed;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #e7e5df;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+        transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(38, 62, 53, 0.12);
+}
+
+.project-image {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-image > span {
+    font-size: 24px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.project-number {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    background-color: #ffffff;
+    border-radius: 50%;
+}
+
+.project-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 800;
+    color: #263e35;
+}
+
+.khaneno-image {
+    background-color: #e8eee8;
+}
+
+.nobatyar-image {
+    background-color: #e8edf5;
+}
+
+.doctor-image {
+    background-color: #f3eae2;
+}
+
+.project-info {
+    padding: 22px;
+}
+
+.project-category {
+    font-size: 12px;
+    color: #b17b50;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.project-info h3 {
+    font-size: 21px;
+    color: #263e35;
+    margin-bottom: 12px;
+}
+
+.project-info p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.project-tags span {
+    padding: 6px 12px;
+    background-color: #f3f2ed;
+    border-radius: 20px;
+    font-size: 11px;
+    color: #263e35;
+}
+
+.project-link {
+    display: inline-block;
+    color: #263e35;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.project-link:hover {
+    color: #b17b50;
+}
+
+.project-link {
+    transition: 0.3s;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: #b17b50;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.section-header h2 {
+    font-size: 32px;
+    color: #263e35;
+    margin-bottom: 15px;
+}
+
+.section-header p {
+    font-size: 15px;
+    color: #777777;
+    line-height: 1.8;
+}
+
+.journey {
+    padding: 100px 8%;
+    position: relative;
+}
+
+.journey-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.journey-intro {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.journey-item {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid #eeeeee;
+    gap: 15px;
+    line-height: 2;
+    
+}
+
+.journey-date {
+    display: inline-block;
+    color: #b17b50;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.journey-item h3 {
+    color: #263e35;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.journey-item p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.journey-item:hover {
+     transform: translateY(-5px);
+     transition: 0.3s ease;
+
+}
+
+/* خط عمودی مسیر یادگیری */
+.journey-list {
+    position: relative;
+}
+
+.journey-list::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background-color: #b17b50;
+}
+
+.journey-item {
+    position: relative;
+}
+
+.journey-item::before {
+    content: "";
+    position: absolute;
+    right: -9px;
+    top: 30px;
+    width: 15px;
+    height: 15px;
+    background-color: #b17b50;
+    border: 3px solid #faf9f6;
+    border-radius: 50%;
+}
+
+/* نمایش بخش مسیر من در موبایل */
+@media (max-width: 768px) {
+    .journey {
+        padding: 60px 5%;
+    }
+
+    .journey-item {
+        padding: 20px;
+    }
+
+    .journey-item h3 {
+        font-size: 17px;
+    }
+}
+
+.contact {
+    padding: 100px 8%;
+    background-color: #faf9f6;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.contact-header span {
+    display: inline-block;
+    color: #934403;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.contact-header h2 {
+    color: #263e35;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.contact-header p {
+    color: #777;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 auto;
+}
+
+.contact-container {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto 50px;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.contact-container img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.contact-image-text {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: #ffffff;
+    z-index: 2;
+}
+
+.contact-image-text h3 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.contact-image-text p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #ffffff;
+    opacity: 0.9;
+}
+
+/* ایجاد لایه تیره روی تصویر */
+
+.contact-container::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+}
+
+
+
+
+
+.contact-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 30px;
+}
+
+/* طراحی برچسب شروع همکاری */
+
+.contact-label {
+    display: inline-block;
+    color: #ba5705;
+    background-color: rgba(177, 123, 80, 0.1);
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.contact-content h3 {
+    color: #263e35;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.contact-content > p {
+    color: #777;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+/* طراحی کارت مشاوره */
+
+.consultation-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #eee;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* طراحی عنوان نیاز به مشاوره */
+
+.consultation-card h4 {
+    display: inline-block;
+    background-color: #07b575;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+/* طراحی توضیحات کارت مشاوره */
+
+.consultation-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* طراحی دکمه مشاهده شماره تماس */
+
+.phone-details summary {
+    display: inline-block;
+    background-color: #f16a4f;
+    color: #eae4e4;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    list-style: none;
+}
+
+/* طراحی بخش نمایش شماره تماس */
+
+.phone-number {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #faf9f6;
+    border-radius: 12px;
+}
+
+/* طراحی شماره تلفن */
+
+.phone-number span {
+    color: #263e35;
+    font-size: 20px;
+    font-weight: 800;
+    direction: ltr;
+}
+
+/* طراحی لینک تماس با من */
+
+.phone-number a {
+    display: inline-block;
+    background-color: #b17b50;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* افکت هاور لینک تماس */
+
+.phone-number a:hover {
+    background-color: #263e35;
+    transform: translateY(-3px);
+}
